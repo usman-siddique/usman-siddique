@@ -35,7 +35,7 @@
 ## 💼 Professional Experience
 
 ### [SAT Japan](https://satjapan.com/)
-**SQA Engineer** | *Aug 2024 – Present*
+**SQA Engineer** | *December 2024 – Present*
 
 **Domain:** Automotive E-commerce • Vehicle Marketplace • Live Auctions • International Shipping • Web & Mobile
 
@@ -100,7 +100,7 @@ YolKar is an intercity ride-sharing platform that allows car owners to publish r
 ---
 
 ### [Cross Solutions](https://www.saasguru.co/)
-**SQA Intern** | *May 2024 – Jul 2024*
+**SQA Intern** | *Sep 2024 – Nov 2024*
 
 **Domain:** SaaS • Cloud Certification • E-learning
 
